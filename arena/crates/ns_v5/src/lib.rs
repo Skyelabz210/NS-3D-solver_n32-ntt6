@@ -691,6 +691,7 @@ pub mod cram_div;
 pub mod cram_div_u128;
 pub mod ns3d_aubin_lions;
 pub mod ns3d_n32_ntt6;
+pub mod ns3d_n32_tray;  // fusion-free: each tray runs the whole step on its own residue
 pub mod cram_div_ext;
 pub mod ns3d_n32_crt_v4;  // u128 substrate solver with widened 2^63 / 5^25 lanes
 pub mod ns3d_n32_roundoff;
